@@ -2769,6 +2769,12 @@
 		(uuid "63c08ec3-1bca-4c0f-9d1d-00ce793388bd")
 	)
 	(junction
+		(at 171.45 100.33)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6acc0622-03e9-4206-8ac3-84f412250a05")
+	)
+	(junction
 		(at 203.2 135.89)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2779,12 +2785,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8785e8eb-e015-412d-9040-c77d8a199153")
-	)
-	(junction
-		(at 171.45 92.71)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8879d76d-dfa6-4d5a-aae4-405e126a62d9")
 	)
 	(junction
 		(at 63.5 45.72)
@@ -2893,16 +2893,6 @@
 			(type default)
 		)
 		(uuid "1896b477-bfb9-4d93-a78a-d4082fb60de0")
-	)
-	(wire
-		(pts
-			(xy 171.45 92.71) (xy 175.26 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "19c19864-9784-4795-95fa-ff1293cbea3f")
 	)
 	(wire
 		(pts
@@ -3496,6 +3486,16 @@
 	)
 	(wire
 		(pts
+			(xy 171.45 100.33) (xy 175.26 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c6d690a-3b5d-4a36-ad45-dc18ec2d23a4")
+	)
+	(wire
+		(pts
 			(xy 80.01 72.39) (xy 85.09 72.39)
 		)
 		(stroke
@@ -4074,7 +4074,7 @@
 	)
 	(global_label "SEC"
 		(shape input)
-		(at 175.26 92.71 0)
+		(at 175.26 100.33 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4084,7 +4084,7 @@
 		)
 		(uuid "12cd02d7-b71e-4fee-8b3a-89a243704f51")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 181.8737 92.71 0)
+			(at 181.8737 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
